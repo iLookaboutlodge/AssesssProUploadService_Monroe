@@ -1,0 +1,623 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="r_cloudModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <Function Name="ilaAttachment" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Mode" Type="varchar" Mode="In" />
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="ln_num" Type="int" Mode="In" />
+          <Parameter Name="bld_num" Type="int" Mode="In" />
+          <Parameter Name="tp" Type="varchar" Mode="In" />
+          <Parameter Name="file_name" Type="varchar" Mode="In" />
+          <Parameter Name="note" Type="varchar" Mode="In" />
+          <Parameter Name="taken_dt" Type="datetime" Mode="In" />
+          <Parameter Name="priority" Type="int" Mode="In" />
+          <Parameter Name="add_by" Type="varchar" Mode="In" />
+          <Parameter Name="add_Dt" Type="datetime" Mode="In" />
+          <Parameter Name="Blob" Type="varbinary(max)" Mode="In" />
+        </Function>
+        <Function Name="ilaBld" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="mode" Type="varchar" Mode="In" />
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="num" Type="int" Mode="In" />
+          <Parameter Name="act" Type="smallint" Mode="In" />
+          <Parameter Name="eff" Type="smallint" Mode="In" />
+          <Parameter Name="impr_tp" Type="varchar" Mode="In" />
+          <Parameter Name="impr_mdl_cd" Type="varchar" Mode="In" />
+          <Parameter Name="class" Type="varchar" Mode="In" />
+          <Parameter Name="qa_cd" Type="varchar" Mode="In" />
+          <Parameter Name="note" Type="varchar" Mode="In" />
+          <Parameter Name="trav" Type="varchar" Mode="In" />
+          <Parameter Name="cap_pct_hx" Type="decimal" Mode="In" />
+          <Parameter Name="cap_yr_hx" Type="int" Mode="In" />
+        </Function>
+        <Function Name="ilaBld_cd_se" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Mode" Type="varchar" Mode="In" />
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="bld_num" Type="int" Mode="In" />
+          <Parameter Name="id_num" Type="int" Mode="In" />
+          <Parameter Name="tp" Type="varchar" Mode="In" />
+          <Parameter Name="cd" Type="varchar" Mode="In" />
+          <Parameter Name="pct" Type="decimal" Mode="In" />
+          <Parameter Name="ln_num" Type="int" Mode="In" />
+        </Function>
+        <Function Name="ilabld_dpr_adj" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Mode" Type="varchar" Mode="In" />
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="bld_num" Type="int" Mode="In" />
+          <Parameter Name="ln_num" Type="int" Mode="In" />
+          <Parameter Name="tp" Type="varchar" Mode="In" />
+          <Parameter Name="adj" Type="decimal" Mode="In" />
+          <Parameter Name="note" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="ilaBld_idx" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Mode" Type="varchar" Mode="In" />
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="bld_num" Type="int" Mode="In" />
+          <Parameter Name="ln_num" Type="int" Mode="In" />
+          <Parameter Name="tp" Type="varchar" Mode="In" />
+          <Parameter Name="adj" Type="decimal" Mode="In" />
+        </Function>
+        <Function Name="ilaBld_ut_se" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Mode" Type="varchar" Mode="In" />
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="bld_num" Type="int" Mode="In" />
+          <Parameter Name="id_num" Type="int" Mode="In" />
+          <Parameter Name="tp" Type="varchar" Mode="In" />
+          <Parameter Name="cd" Type="varchar" Mode="In" />
+          <Parameter Name="uts" Type="decimal" Mode="In" />
+          <Parameter Name="ln_num" Type="int" Mode="In" />
+        </Function>
+        <Function Name="ilaDates" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="main_dt" Type="datetime" Mode="In" />
+          <Parameter Name="la_dt" Type="datetime" Mode="In" />
+          <Parameter Name="lg_dt" Type="datetime" Mode="In" />
+          <Parameter Name="sa_dt" Type="datetime" Mode="In" />
+          <Parameter Name="bt_dt" Type="datetime" Mode="In" />
+          <Parameter Name="xf_dt" Type="datetime" Mode="In" />
+          <Parameter Name="ex_dt" Type="datetime" Mode="In" />
+          <Parameter Name="pc_dt" Type="datetime" Mode="In" />
+          <Parameter Name="in_dt" Type="datetime" Mode="In" />
+          <Parameter Name="si_dt" Type="datetime" Mode="In" />
+          <Parameter Name="se_dt" Type="datetime" Mode="In" />
+          <Parameter Name="vr_dt" Type="datetime" Mode="In" />
+          <Parameter Name="pt_dt" Type="datetime" Mode="In" />
+          <Parameter Name="dn_dt" Type="datetime" Mode="In" />
+          <Parameter Name="rev_dt" Type="datetime" Mode="In" />
+          <Parameter Name="rev_by" Type="varchar" Mode="In" />
+          <Parameter Name="la_appr_dt" Type="datetime" Mode="In" />
+          <Parameter Name="la_appr_by" Type="varchar" Mode="In" />
+          <Parameter Name="xf_appr_dt" Type="datetime" Mode="In" />
+          <Parameter Name="xf_appr_by" Type="varchar" Mode="In" />
+          <Parameter Name="lg_appr_dt" Type="datetime" Mode="In" />
+          <Parameter Name="lg_appr_by" Type="varchar" Mode="In" />
+          <Parameter Name="in_appr_dt" Type="datetime" Mode="In" />
+          <Parameter Name="in_appr_by" Type="varchar" Mode="In" />
+          <Parameter Name="pt_appr_dt" Type="datetime" Mode="In" />
+          <Parameter Name="pt_appr_by" Type="varchar" Mode="In" />
+          <Parameter Name="vr_appr_dt" Type="datetime" Mode="In" />
+          <Parameter Name="vr_appr_by" Type="varchar" Mode="In" />
+          <Parameter Name="sh_appr_dt" Type="datetime" Mode="In" />
+          <Parameter Name="sh_appr_by" Type="varchar" Mode="In" />
+          <Parameter Name="new_own_dt" Type="datetime" Mode="In" />
+          <Parameter Name="follow_up_dt" Type="datetime" Mode="In" />
+          <Parameter Name="follow_up_by" Type="varchar" Mode="In" />
+          <Parameter Name="insp_src_cd" Type="char" Mode="In" />
+          <Parameter Name="last_appr_dt" Type="datetime" Mode="In" />
+          <Parameter Name="last_appr_by" Type="varchar" Mode="In" />
+          <Parameter Name="appr_dt" Type="datetime" Mode="In" />
+          <Parameter Name="notice_dt" Type="datetime" Mode="In" />
+          <Parameter Name="settle_dt" Type="datetime" Mode="In" />
+          <Parameter Name="certified_dt" Type="datetime" Mode="In" />
+          <Parameter Name="correction_dt" Type="datetime" Mode="In" />
+          <Parameter Name="ex_use_dt" Type="datetime" Mode="In" />
+          <Parameter Name="ex_use_appr_by" Type="varchar" Mode="In" />
+          <Parameter Name="aerial_insp_dt" Type="datetime" Mode="In" />
+          <Parameter Name="aerial_appr_by" Type="varchar" Mode="In" />
+          <Parameter Name="aerial_pht_dt" Type="datetime" Mode="In" />
+          <Parameter Name="rev_insp_src_cd" Type="char" Mode="In" />
+          <Parameter Name="pt_appr_insp_src_cd" Type="char" Mode="In" />
+          <Parameter Name="vr_appr_insp_src_cd" Type="char" Mode="In" />
+          <Parameter Name="sh_appr_insp_src_cd" Type="char" Mode="In" />
+        </Function>
+        <Function Name="ilaGet_bld_cd_se_id_by_ln_num" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="bld_num" Type="int" Mode="In" />
+          <Parameter Name="ln_num" Type="int" Mode="In" />
+          <Parameter Name="id_num" Type="int" Mode="InOut" />
+        </Function>
+        <Function Name="ilaGet_bld_idx_ln_num_by_tp" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="bld_num" Type="int" Mode="In" />
+          <Parameter Name="tp" Type="char" Mode="In" />
+          <Parameter Name="ln_num" Type="int" Mode="InOut" />
+        </Function>
+        <Function Name="ilaGet_bld_ut_se_id_by_ln_num" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="bld_num" Type="int" Mode="In" />
+          <Parameter Name="ln_num" Type="int" Mode="In" />
+          <Parameter Name="id_num" Type="int" Mode="InOut" />
+        </Function>
+        <Function Name="ilaInsertCAMADataUpdates" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="propertyID" Type="varchar" Mode="In" />
+          <Parameter Name="userName" Type="varchar" Mode="In" />
+          <Parameter Name="TargetTable" Type="varchar" Mode="In" />
+          <Parameter Name="TargetColumn" Type="varchar" Mode="In" />
+          <Parameter Name="TargetColumnType" Type="varchar" Mode="In" />
+          <Parameter Name="DataValue" Type="varchar" Mode="In" />
+          <Parameter Name="DataValue_old" Type="varchar" Mode="In" />
+          <Parameter Name="TargetFilter" Type="varchar" Mode="In" />
+          <Parameter Name="RowPKFilter" Type="varchar" Mode="In" />
+          <Parameter Name="RowOperation" Type="varchar" Mode="In" />
+          <Parameter Name="ItemOperation" Type="varchar" Mode="In" />
+          <Parameter Name="UpdateType" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="ilaInsertCAMAMediaUpdates" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="propertyID" Type="varchar" Mode="In" />
+          <Parameter Name="userName" Type="varchar" Mode="In" />
+          <Parameter Name="TargetTable" Type="varchar" Mode="In" />
+          <Parameter Name="TargetColumn" Type="varchar" Mode="In" />
+          <Parameter Name="TargetColumnType" Type="varchar" Mode="In" />
+          <Parameter Name="DataValue" Type="varchar" Mode="In" />
+          <Parameter Name="DataValue_old" Type="varchar" Mode="In" />
+          <Parameter Name="TargetFilter" Type="varchar" Mode="In" />
+          <Parameter Name="RowPKFilter" Type="varchar" Mode="In" />
+          <Parameter Name="RowOperation" Type="varchar" Mode="In" />
+          <Parameter Name="ItemOperation" Type="varchar" Mode="In" />
+          <Parameter Name="UpdateType" Type="varchar" Mode="In" />
+          <Parameter Name="DescType" Type="varchar" Mode="In" />
+          <Parameter Name="DescString" Type="varchar(max)" Mode="In" />
+          <Parameter Name="DescNote" Type="varchar(max)" Mode="In" />
+          <Parameter Name="ImageData" Type="varchar(max)" Mode="In" />
+          <Parameter Name="IsSketch" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="ilaInsertCAMAUpdates" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="propertyID" Type="varchar" Mode="In" />
+          <Parameter Name="userName" Type="varchar" Mode="In" />
+          <Parameter Name="uploadedJSON" Type="nvarchar(max)" Mode="In" />
+        </Function>
+        <Function Name="ilaLnd" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Mode" Type="varchar" Mode="In" />
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="lnd_id" Type="int" Mode="In" />
+          <Parameter Name="LandType" Type="varchar" Mode="In" />
+          <Parameter Name="tp" Type="char" Mode="In" />
+          <Parameter Name="num" Type="int" Mode="In" />
+          <Parameter Name="use_cd" Type="char" Mode="In" />
+          <Parameter Name="zone" Type="varchar" Mode="In" />
+          <Parameter Name="frnt" Type="decimal" Mode="In" />
+          <Parameter Name="dpth" Type="decimal" Mode="In" />
+          <Parameter Name="acreage" Type="decimal" Mode="In" />
+          <Parameter Name="cond" Type="decimal" Mode="In" />
+          <Parameter Name="unit_prc" Type="decimal" Mode="In" />
+          <Parameter Name="uts" Type="decimal" Mode="In" />
+          <Parameter Name="tot_adj" Type="decimal" Mode="In" />
+          <Parameter Name="lnd_note" Type="varchar" Mode="In" />
+          <Parameter Name="cap_pct_hx" Type="decimal" Mode="In" />
+          <Parameter Name="cap_yr_hx" Type="int" Mode="In" />
+        </Function>
+        <Function Name="ilaNotes" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="ln_num" Type="smallint" Mode="In" />
+          <Parameter Name="pg_num" Type="smallint" Mode="In" />
+          <Parameter Name="cd" Type="char" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="dt" Type="datetime" Mode="In" />
+          <Parameter Name="prc_flg" Type="char" Mode="In" />
+          <Parameter Name="flg" Type="char" Mode="In" />
+          <Parameter Name="note" Type="varchar" Mode="In" />
+          <Parameter Name="bld_num" Type="int" Mode="In" />
+          <Parameter Name="note_type" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="ilaPermit" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Mode" Type="varchar" Mode="In" />
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="ID" Type="int" Mode="In" />
+          <Parameter Name="status" Type="char" Mode="In" />
+          <Parameter Name="yr" Type="smallint" Mode="In" />
+          <Parameter Name="issue_dt" Type="datetime" Mode="In" />
+          <Parameter Name="final_dt" Type="datetime" Mode="In" />
+          <Parameter Name="co_dt" Type="datetime" Mode="In" />
+          <Parameter Name="permit_type" Type="varchar" Mode="In" />
+          <Parameter Name="property_tp" Type="varchar" Mode="In" />
+          <Parameter Name="permit_num" Type="varchar" Mode="In" />
+          <Parameter Name="dscr" Type="varchar" Mode="In" />
+          <Parameter Name="Permitln_Type" Type="char" Mode="In" />
+        </Function>
+        <Function Name="ilaPermitNote" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Mode" Type="varchar" Mode="In" />
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="permit_id" Type="int" Mode="In" />
+          <Parameter Name="ln" Type="int" Mode="In" />
+          <Parameter Name="fld" Type="varchar" Mode="In" />
+          <Parameter Name="dscr" Type="varchar" Mode="In" />
+        </Function>
+        <Function Name="ilaPostRecalcTasks" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="strap" Type="char" Mode="In" />
+        </Function>
+        <Function Name="ilaxFob" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Mode" Type="varchar" Mode="In" />
+          <Parameter Name="action" Type="varchar" Mode="In" />
+          <Parameter Name="user_ID" Type="varchar" Mode="In" />
+          <Parameter Name="strap" Type="char" Mode="In" />
+          <Parameter Name="xf_id" Type="int" Mode="In" />
+          <Parameter Name="ln_num" Type="smallint" Mode="In" />
+          <Parameter Name="bld_num" Type="int" Mode="In" />
+          <Parameter Name="cd" Type="char" Mode="In" />
+          <Parameter Name="ln" Type="int" Mode="In" />
+          <Parameter Name="wd" Type="int" Mode="In" />
+          <Parameter Name="ht" Type="int" Mode="In" />
+          <Parameter Name="note" Type="varchar" Mode="In" />
+          <Parameter Name="orig_cond" Type="decimal" Mode="In" />
+          <Parameter Name="ob_pct" Type="decimal" Mode="In" />
+          <Parameter Name="yr_blt" Type="int" Mode="In" />
+          <Parameter Name="yr_eff" Type="int" Mode="In" />
+          <Parameter Name="yr_roll" Type="int" Mode="In" />
+          <Parameter Name="pct_cond" Type="decimal" Mode="In" />
+          <Parameter Name="key_prc" Type="decimal" Mode="In" />
+          <Parameter Name="adj_key_prc" Type="decimal" Mode="In" />
+          <Parameter Name="cap_pct_hx" Type="decimal" Mode="In" />
+          <Parameter Name="grade" Type="int" Mode="In" />
+          <Parameter Name="uts" Type="decimal" Mode="In" />
+        </Function>
+        <EntityContainer Name="r_cloudModelStoreContainer" />
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="r_cloudModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityContainer Name="r_cloudEntities" annotation:LazyLoadingEnabled="true" >
+          <FunctionImport Name="ilaNotes" ReturnType="Collection(Int32)">
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="ln_num" Mode="In" Type="Int16" />
+            <Parameter Name="pg_num" Mode="In" Type="Int16" />
+            <Parameter Name="cd" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="dt" Mode="In" Type="DateTime" />
+            <Parameter Name="prc_flg" Mode="In" Type="String" />
+            <Parameter Name="flg" Mode="In" Type="String" />
+            <Parameter Name="note" Mode="In" Type="String" />
+            <Parameter Name="bld_num" Mode="In" Type="Int32" />
+            <Parameter Name="note_type" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="ilaDates" ReturnType="Collection(Int32)">
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="main_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="la_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="lg_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="sa_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="bt_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="xf_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="ex_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="pc_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="in_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="si_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="se_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="vr_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="pt_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="dn_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="rev_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="rev_by" Mode="In" Type="String" />
+            <Parameter Name="la_appr_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="la_appr_by" Mode="In" Type="String" />
+            <Parameter Name="xf_appr_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="xf_appr_by" Mode="In" Type="String" />
+            <Parameter Name="lg_appr_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="lg_appr_by" Mode="In" Type="String" />
+            <Parameter Name="in_appr_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="in_appr_by" Mode="In" Type="String" />
+            <Parameter Name="pt_appr_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="pt_appr_by" Mode="In" Type="String" />
+            <Parameter Name="vr_appr_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="vr_appr_by" Mode="In" Type="String" />
+            <Parameter Name="sh_appr_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="sh_appr_by" Mode="In" Type="String" />
+            <Parameter Name="new_own_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="follow_up_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="follow_up_by" Mode="In" Type="String" />
+            <Parameter Name="insp_src_cd" Mode="In" Type="String" />
+            <Parameter Name="last_appr_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="last_appr_by" Mode="In" Type="String" />
+            <Parameter Name="appr_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="notice_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="settle_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="certified_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="correction_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="ex_use_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="ex_use_appr_by" Mode="In" Type="String" />
+            <Parameter Name="aerial_insp_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="aerial_appr_by" Mode="In" Type="String" />
+            <Parameter Name="aerial_pht_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="rev_insp_src_cd" Mode="In" Type="String" />
+            <Parameter Name="pt_appr_insp_src_cd" Mode="In" Type="String" />
+            <Parameter Name="vr_appr_insp_src_cd" Mode="In" Type="String" />
+            <Parameter Name="sh_appr_insp_src_cd" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="ilaxFob" ReturnType="Collection(Int32)">
+            <Parameter Name="Mode" Mode="In" Type="String" />
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="xf_id" Mode="In" Type="Int32" />
+            <Parameter Name="ln_num" Mode="In" Type="Int16" />
+            <Parameter Name="bld_num" Mode="In" Type="Int32" />
+            <Parameter Name="cd" Mode="In" Type="String" />
+            <Parameter Name="ln" Mode="In" Type="Int32" />
+            <Parameter Name="wd" Mode="In" Type="Int32" />
+            <Parameter Name="ht" Mode="In" Type="Int32" />
+            <Parameter Name="note" Mode="In" Type="String" />
+            <Parameter Name="orig_cond" Mode="In" Type="Decimal" />
+            <Parameter Name="ob_pct" Mode="In" Type="Decimal" />
+            <Parameter Name="yr_blt" Mode="In" Type="Int32" />
+            <Parameter Name="yr_eff" Mode="In" Type="Int32" />
+            <Parameter Name="yr_roll" Mode="In" Type="Int32" />
+            <Parameter Name="pct_cond" Mode="In" Type="Decimal" />
+            <Parameter Name="key_prc" Mode="In" Type="Decimal" />
+            <Parameter Name="adj_key_prc" Mode="In" Type="Decimal" />
+            <Parameter Name="cap_pct_hx" Mode="In" Type="Decimal" />
+            <Parameter Name="grade" Mode="In" Type="Int32" />
+            <Parameter Name="uts" Mode="In" Type="Decimal" />
+          </FunctionImport>
+          <FunctionImport Name="ilaBld_cd_se" ReturnType="Collection(Int32)">
+            <Parameter Name="Mode" Mode="In" Type="String" />
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="bld_num" Mode="In" Type="Int32" />
+            <Parameter Name="id_num" Mode="In" Type="Int32" />
+            <Parameter Name="tp" Mode="In" Type="String" />
+            <Parameter Name="cd" Mode="In" Type="String" />
+            <Parameter Name="pct" Mode="In" Type="Decimal" />
+            <Parameter Name="ln_num" Mode="In" Type="Int32" />
+          </FunctionImport>
+          <FunctionImport Name="ilaBld_ut_se" ReturnType="Collection(Int32)">
+            <Parameter Name="Mode" Mode="In" Type="String" />
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="bld_num" Mode="In" Type="Int32" />
+            <Parameter Name="id_num" Mode="In" Type="Int32" />
+            <Parameter Name="tp" Mode="In" Type="String" />
+            <Parameter Name="cd" Mode="In" Type="String" />
+            <Parameter Name="uts" Mode="In" Type="Decimal" />
+            <Parameter Name="ln_num" Mode="In" Type="Int32" />
+          </FunctionImport>
+          <FunctionImport Name="ilabld_dpr_adj" ReturnType="Collection(Int32)">
+            <Parameter Name="Mode" Mode="In" Type="String" />
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="bld_num" Mode="In" Type="Int32" />
+            <Parameter Name="ln_num" Mode="In" Type="Int32" />
+            <Parameter Name="tp" Mode="In" Type="String" />
+            <Parameter Name="adj" Mode="In" Type="Decimal" />
+            <Parameter Name="note" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="ilaBld_idx" ReturnType="Collection(Int32)">
+            <Parameter Name="Mode" Mode="In" Type="String" />
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="bld_num" Mode="In" Type="Int32" />
+            <Parameter Name="ln_num" Mode="In" Type="Int32" />
+            <Parameter Name="tp" Mode="In" Type="String" />
+            <Parameter Name="adj" Mode="In" Type="Decimal" />
+          </FunctionImport>
+          <FunctionImport Name="ilaGet_bld_cd_se_id_by_ln_num">
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="bld_num" Mode="In" Type="Int32" />
+            <Parameter Name="ln_num" Mode="In" Type="Int32" />
+            <Parameter Name="id_num" Mode="InOut" Type="Int32" />
+          </FunctionImport>
+          <FunctionImport Name="ilaGet_bld_idx_ln_num_by_tp">
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="bld_num" Mode="In" Type="Int32" />
+            <Parameter Name="tp" Mode="In" Type="String" />
+            <Parameter Name="ln_num" Mode="InOut" Type="Int32" />
+          </FunctionImport>
+          <FunctionImport Name="ilaLnd" ReturnType="Collection(Int32)">
+            <Parameter Name="Mode" Mode="In" Type="String" />
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="lnd_id" Mode="In" Type="Int32" />
+            <Parameter Name="LandType" Mode="In" Type="String" />
+            <Parameter Name="tp" Mode="In" Type="String" />
+            <Parameter Name="num" Mode="In" Type="Int32" />
+            <Parameter Name="use_cd" Mode="In" Type="String" />
+            <Parameter Name="zone" Mode="In" Type="String" />
+            <Parameter Name="frnt" Mode="In" Type="Decimal" />
+            <Parameter Name="dpth" Mode="In" Type="Decimal" />
+            <Parameter Name="acreage" Mode="In" Type="Decimal" />
+            <Parameter Name="cond" Mode="In" Type="Decimal" />
+            <Parameter Name="unit_prc" Mode="In" Type="Decimal" />
+            <Parameter Name="uts" Mode="In" Type="Decimal" />
+            <Parameter Name="tot_adj" Mode="In" Type="Decimal" />
+            <Parameter Name="lnd_note" Mode="In" Type="String" />
+            <Parameter Name="cap_pct_hx" Mode="In" Type="Decimal" />
+            <Parameter Name="cap_yr_hx" Mode="In" Type="Int32" />
+          </FunctionImport>
+          <FunctionImport Name="ilaPermitNote" ReturnType="Collection(Int32)">
+            <Parameter Name="Mode" Mode="In" Type="String" />
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="permit_id" Mode="In" Type="Int32" />
+            <Parameter Name="ln" Mode="In" Type="Int32" />
+            <Parameter Name="fld" Mode="In" Type="String" />
+            <Parameter Name="dscr" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="ilaAttachment" ReturnType="Collection(Int32)">
+            <Parameter Name="Mode" Mode="In" Type="String" />
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="ln_num" Mode="In" Type="Int32" />
+            <Parameter Name="bld_num" Mode="In" Type="Int32" />
+            <Parameter Name="tp" Mode="In" Type="String" />
+            <Parameter Name="file_name" Mode="In" Type="String" />
+            <Parameter Name="note" Mode="In" Type="String" />
+            <Parameter Name="taken_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="priority" Mode="In" Type="Int32" />
+            <Parameter Name="add_by" Mode="In" Type="String" />
+            <Parameter Name="add_Dt" Mode="In" Type="DateTime" />
+            <Parameter Name="Blob" Mode="In" Type="Binary" />
+          </FunctionImport>
+          <FunctionImport Name="ilaPostRecalcTasks">
+          <Parameter Name="strap" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="ilaInsertCAMADataUpdates">
+            <Parameter Name="propertyID" Mode="In" Type="String" />
+            <Parameter Name="userName" Mode="In" Type="String" />
+            <Parameter Name="TargetTable" Mode="In" Type="String" />
+            <Parameter Name="TargetColumn" Mode="In" Type="String" />
+            <Parameter Name="TargetColumnType" Mode="In" Type="String" />
+            <Parameter Name="DataValue" Mode="In" Type="String" />
+            <Parameter Name="DataValue_old" Mode="In" Type="String" />
+            <Parameter Name="TargetFilter" Mode="In" Type="String" />
+            <Parameter Name="RowPKFilter" Mode="In" Type="String" />
+            <Parameter Name="RowOperation" Mode="In" Type="String" />
+            <Parameter Name="ItemOperation" Mode="In" Type="String" />
+            <Parameter Name="UpdateType" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="ilaInsertCAMAMediaUpdates">
+            <Parameter Name="propertyID" Mode="In" Type="String" />
+            <Parameter Name="userName" Mode="In" Type="String" />
+            <Parameter Name="TargetTable" Mode="In" Type="String" />
+            <Parameter Name="TargetColumn" Mode="In" Type="String" />
+            <Parameter Name="TargetColumnType" Mode="In" Type="String" />
+            <Parameter Name="DataValue" Mode="In" Type="String" />
+            <Parameter Name="DataValue_old" Mode="In" Type="String" />
+            <Parameter Name="TargetFilter" Mode="In" Type="String" />
+            <Parameter Name="RowPKFilter" Mode="In" Type="String" />
+            <Parameter Name="RowOperation" Mode="In" Type="String" />
+            <Parameter Name="ItemOperation" Mode="In" Type="String" />
+            <Parameter Name="UpdateType" Mode="In" Type="String" />
+            <Parameter Name="DescType" Mode="In" Type="String" />
+            <Parameter Name="DescString" Mode="In" Type="String" />
+            <Parameter Name="DescNote" Mode="In" Type="String" />
+            <Parameter Name="ImageData" Mode="In" Type="String" />
+            <Parameter Name="IsSketch" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="ilaInsertCAMAUpdates">
+            <Parameter Name="propertyID" Mode="In" Type="String" />
+            <Parameter Name="userName" Mode="In" Type="String" />
+            <Parameter Name="uploadedJSON" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="ilaPermit" ReturnType="Collection(Int32)">
+            <Parameter Name="Mode" Mode="In" Type="String" />
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="ID" Mode="In" Type="Int32" />
+            <Parameter Name="status" Mode="In" Type="String" />
+            <Parameter Name="yr" Mode="In" Type="Int16" />
+            <Parameter Name="issue_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="final_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="co_dt" Mode="In" Type="DateTime" />
+            <Parameter Name="permit_type" Mode="In" Type="String" />
+            <Parameter Name="property_tp" Mode="In" Type="String" />
+            <Parameter Name="permit_num" Mode="In" Type="String" />
+            <Parameter Name="dscr" Mode="In" Type="String" />
+            <Parameter Name="Permitln_Type" Mode="In" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="ilaBld" ReturnType="Collection(Int32)">
+            <Parameter Name="mode" Mode="In" Type="String" />
+            <Parameter Name="action" Mode="In" Type="String" />
+            <Parameter Name="user_ID" Mode="In" Type="String" />
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="num" Mode="In" Type="Int32" />
+            <Parameter Name="act" Mode="In" Type="Int16" />
+            <Parameter Name="eff" Mode="In" Type="Int16" />
+            <Parameter Name="impr_tp" Mode="In" Type="String" />
+            <Parameter Name="impr_mdl_cd" Mode="In" Type="String" />
+            <Parameter Name="class" Mode="In" Type="String" />
+            <Parameter Name="qa_cd" Mode="In" Type="String" />
+            <Parameter Name="note" Mode="In" Type="String" />
+            <Parameter Name="trav" Mode="In" Type="String" />
+            <Parameter Name="cap_pct_hx" Mode="In" Type="Decimal" />
+            <Parameter Name="cap_yr_hx" Mode="In" Type="Int32" />
+          </FunctionImport>
+          <FunctionImport Name="ilaGet_bld_ut_se_id_by_ln_num">
+            <Parameter Name="strap" Mode="In" Type="String" />
+            <Parameter Name="bld_num" Mode="In" Type="Int32" />
+            <Parameter Name="ln_num" Mode="In" Type="Int32" />
+            <Parameter Name="id_num" Mode="InOut" Type="Int32" />
+          </FunctionImport>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="r_cloudModelStoreContainer" CdmEntityContainer="r_cloudEntities" >
+          <FunctionImportMapping FunctionImportName="ilaNotes" FunctionName="r_cloudModel.Store.ilaNotes" />
+          <FunctionImportMapping FunctionImportName="ilaDates" FunctionName="r_cloudModel.Store.ilaDates" />
+          <FunctionImportMapping FunctionImportName="ilaxFob" FunctionName="r_cloudModel.Store.ilaxFob" />
+          <FunctionImportMapping FunctionImportName="ilaBld_cd_se" FunctionName="r_cloudModel.Store.ilaBld_cd_se" />
+          <FunctionImportMapping FunctionImportName="ilaBld_ut_se" FunctionName="r_cloudModel.Store.ilaBld_ut_se" />
+          <FunctionImportMapping FunctionImportName="ilabld_dpr_adj" FunctionName="r_cloudModel.Store.ilabld_dpr_adj" />
+          <FunctionImportMapping FunctionImportName="ilaBld_idx" FunctionName="r_cloudModel.Store.ilaBld_idx" />
+          <FunctionImportMapping FunctionImportName="ilaGet_bld_cd_se_id_by_ln_num" FunctionName="r_cloudModel.Store.ilaGet_bld_cd_se_id_by_ln_num" />
+          <FunctionImportMapping FunctionImportName="ilaGet_bld_idx_ln_num_by_tp" FunctionName="r_cloudModel.Store.ilaGet_bld_idx_ln_num_by_tp" />
+          <FunctionImportMapping FunctionImportName="ilaLnd" FunctionName="r_cloudModel.Store.ilaLnd" />
+          <FunctionImportMapping FunctionImportName="ilaPermitNote" FunctionName="r_cloudModel.Store.ilaPermitNote" />
+          <FunctionImportMapping FunctionImportName="ilaAttachment" FunctionName="r_cloudModel.Store.ilaAttachment" />
+          <FunctionImportMapping FunctionImportName="ilaPostRecalcTasks" FunctionName="r_cloudModel.Store.ilaPostRecalcTasks" />
+          <FunctionImportMapping FunctionImportName="ilaInsertCAMADataUpdates" FunctionName="r_cloudModel.Store.ilaInsertCAMADataUpdates" />
+          <FunctionImportMapping FunctionImportName="ilaInsertCAMAMediaUpdates" FunctionName="r_cloudModel.Store.ilaInsertCAMAMediaUpdates" />
+          <FunctionImportMapping FunctionImportName="ilaInsertCAMAUpdates" FunctionName="r_cloudModel.Store.ilaInsertCAMAUpdates" />
+          <FunctionImportMapping FunctionImportName="ilaPermit" FunctionName="r_cloudModel.Store.ilaPermit" />
+          <FunctionImportMapping FunctionImportName="ilaBld" FunctionName="r_cloudModel.Store.ilaBld" />
+          <FunctionImportMapping FunctionImportName="ilaGet_bld_ut_se_id_by_ln_num" FunctionName="r_cloudModel.Store.ilaGet_bld_ut_se_id_by_ln_num" />
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>
