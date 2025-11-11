@@ -39,6 +39,10 @@ BEGIN
 	if (@column = 'Tags' and CHARINDEX('[[', @trimmedJSON) > 0)
 	begin
 		SET @trimmedJSON = replace(replace(replace(SUBSTRING(@trimmedJSON, CHARINDEX('[[', @trimmedJSON), CHARINDEX(']]', @trimmedJSON) - CHARINDEX('[[', @trimmedJSON) + 2), ',', ':'),'[[',''),']]','');
+		--added following 2 lines for fotmatting correctly 2025-11-03
+		SET @trimmedJSON = replace(@trimmedJSON,']:', ',')
+		SET @trimmedJSON = replace(replace(@trimmedJSON,']',''),'[','');
+
 		SET @trimmedJSON = @trimmedJSON +','
 		--select @trimmedJSON
 

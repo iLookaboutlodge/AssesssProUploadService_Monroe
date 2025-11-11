@@ -39,6 +39,17 @@ BEGIN
 
 --*/
 
+/*
+	declare
+		@parcelID varchar(100) = '136O A 005',
+		@targetTable varchar(100)='SFYI',
+		@CAID int = 7,
+		@PCAID int = 0,
+		@Bld_Saved_Ret_ID int 
+
+--*/
+
+
 	declare @rtnCode int =200;
 
 	declare @propertyID int
@@ -94,8 +105,11 @@ BEGIN
 	--select * from [Assess50Monroe].[dbo].Buildings b where PropertyID = '1168246'
 	--select @Bld_Saved_Ret_ID
 
+	return @rtnCode;
+
 END 
 
 GO
+
 
 

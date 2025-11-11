@@ -1,3 +1,7 @@
+select * from ila.ilaCAMAUpdates where propertyID = '1000876'
+select * from ila.ilaCAMADataUpdates where propertyID = '1000876' and statusid = 0
+select * from ila.ilaCAMAMediaUpdates where propertyID = '1000876' and statusid = 0
+
 select * from ila.ilaCAMAUpdates where propertyID = '1001970'
 select * from ila.ilaCAMADataUpdates where propertyID = '1001970' and statusid = 0
 select * from ila.ilaCAMAMediaUpdates where propertyID = '1001970' and statusid = 0
@@ -13,6 +17,9 @@ select * from ila.ilaCAMAMediaUpdates where propertyID = '1002372' and statusid 
 select * from ila.ilaCAMAUpdates where propertyID = '1507351'
 select * from ila.ilaCAMADataUpdates where propertyID = '1507351' and statusid = 0
 select * from ila.ilaCAMAMediaUpdates where propertyID = '1507351' and statusid = 0
+
+select * from Buildings where propertyid = '1000698'
+
 
 select * from SketchedAreas where PropertyID = '1507351' and yearid = 2025
 select * from Sketch where PropertyID = '1507351'
